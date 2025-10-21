@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subsolo 13 — About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-max">
+  <div class="bg noise"></div><div class="bg particles"></div><div class="bg vignette"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">SUBSOLO 13</a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="btnCarrinho" class="btn glass strong"><span>🛒</span><span id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container about-main">
+    <section class="about-hero">
+      <h1 class="title-xxl">Subsolo 13</h1>
+      <p class="lead">Moda urbana da penumbra: metal, silêncio e impacto visual.</p>
+    </section>
+
+    <section class="about-grid">
+      <article class="about-card glass">
+        <h3>Manifesto</h3>
+        <p>Somos o ruído entre prédios. Roupas para a noite, hardware visível, linhas duras. Zero barulho, máximo impacto.</p>
+      </article>
+      <article class="about-card glass">
+        <h3>Processo</h3>
+        <p>Peças com texturas táteis, sobreposições e acabamentos metálicos. Modelagem confortável para o caos urbano.</p>
+      </article>
+      <article class="about-card glass">
+        <h3>Compromisso</h3>
+        <p>Pequenos lotes, materiais de alta durabilidade, produção responsável e transparência total.</p>
+      </article>
+    </section>
+  </main>
+
+  <!-- Carrinho -->
+  <aside id="carrinho" class="carrinho glass-strong" aria-hidden="true">
+    <div class="carrinho-header">
+      <h2>🛍️ Carrinho</h2>
+      <button id="fecharCarrinho" class="close-btn">✖</button>
+    </div>
+    <ul id="carrinhoItens" class="carrinho-itens"></ul>
+    <div class="carrinho-footer">
+      <p>Total: <strong id="total">R$ 0,00</strong></p>
+      <div class="cart-actions">
+        <button id="limparCarrinho" class="btn">Limpar</button>
+        <button id="finalizarCompra" class="btn primary">Finalizar</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Subsolo 13</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

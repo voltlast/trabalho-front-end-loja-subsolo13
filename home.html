@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Subsolo 13 — Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="moltom.png" as="image">
+  <link rel="preload" href="calça de olhos.webp" as="image">
+  <link rel="preload" href="camisa olho.png" as="image">
+  <link rel="preload" href="content.png" as="image">
+</head>
+<body class="theme-max">
+  <!-- BG layers (grunge + particles + glow) -->
+  <div class="bg noise"></div>
+  <div class="bg particles"></div>
+  <div class="bg vignette"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Subsolo 13">SUBSOLO 13</a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html" class="nav-link active">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="btnCarrinho" class="btn glass strong" aria-label="Abrir carrinho">
+          <span class="cart-ico">🛒</span>
+          <span id="cart-count">0</span>
+        </button>
+        <button id="menuToggle" class="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1 class="title-xxl">Dark <span>Maximal</span> Drop</h1>
+      <p class="lead">Metal, neon & concreto. Edição “Subsolo Noturno”.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="gridProdutos" class="produtos-grid">
+      <!-- Moletom -->
+      <article class="card glow" data-id="p1" data-name="Moletom Esqueleto" data-price="329.90" data-desc="Moletom pesado com aplique esqueleto modular.">
+        <div class="card-media">
+          <img src="moltom.png" alt="Moletom Esqueleto">
+          <div class="media-chrome"></div>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Moletom Esqueleto</h2>
+          <p class="card-desc">Estruturas destacáveis, contraste cinza metalizado.</p>
+          <div class="card-actions">
+            <span class="price">R$ 329,90</span>
+            <div class="action-buttons">
+              <button class="btn view-product">Ver</button>
+              <button class="btn primary add-cart">Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Calça -->
+      <article class="card glow" data-id="p2" data-name="Calça Destroyer Eye" data-price="259.90" data-desc="Destroyed fit, aros, tiras e patches 'eye'.">
+        <div class="card-media">
+          <img src="calça de olhos.webp" alt="Calça Destroyer Eye">
+          <div class="media-chrome"></div>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Calça Destroyer Eye</h2>
+          <p class="card-desc">Denim denso com hardware e rasgos artesanais.</p>
+          <div class="card-actions">
+            <span class="price">R$ 259,90</span>
+            <div class="action-buttons">
+              <button class="btn view-product">Ver</button>
+              <button class="btn primary add-cart">Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Camisa -->
+      <article class="card glow" data-id="p3" data-name="Camisa Olho Noturno" data-price="169.90" data-desc="Malha premium com aplique olho metálico.">
+        <div class="card-media">
+          <img src="camisa olho.png" alt="Camisa Olho Noturno">
+          <div class="media-chrome"></div>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Camisa Olho Noturno</h2>
+          <p class="card-desc">Oversized minimal com recorte central.</p>
+          <div class="card-actions">
+            <span class="price">R$ 169,90</span>
+            <div class="action-buttons">
+              <button class="btn view-product">Ver</button>
+              <button class="btn primary add-cart">Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Jaqueta -->
+      <article class="card glow" data-id="p4" data-name="Jaqueta Stitch Ritual" data-price="389.90" data-desc="Alfaiataria dark com ilhoses e costuras rituais.">
+        <div class="card-media">
+          <img src="content.png" alt="Jaqueta Stitch Ritual">
+          <div class="media-chrome"></div>
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Jaqueta Stitch Ritual</h2>
+          <p class="card-desc">Detalhes vermelhos, textura tática, pegada club.</p>
+          <div class="card-actions">
+            <span class="price">R$ 389,90</span>
+            <div class="action-buttons">
+              <button class="btn view-product">Ver</button>
+              <button class="btn primary add-cart">Adicionar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modalProduto" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-card glass-strong" role="document" aria-labelledby="modalNome">
+      <button id="closeModal" class="modal-close" aria-label="Fechar">✖</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-content">
+        <h3 id="modalNome">Produto</h3>
+        <p id="modalDesc" class="muted">Descrição</p>
+        <div class="modal-actions">
+          <div class="modal-qty">
+            <span>Qtd</span>
+            <div class="qty-controls">
+              <button id="qtyMinus" class="qty-btn">−</button>
+              <span id="qtyValue">1</span>
+              <button id="qtyPlus" class="qty-btn">+</button>
+            </div>
+          </div>
+          <span id="modalPreco" class="modal-price">R$ 0,00</span>
+        </div>
+        <div class="modal-footer">
+          <button id="modalAdd" class="btn primary">Adicionar ao carrinho</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carrinho -->
+  <aside id="carrinho" class="carrinho glass-strong" aria-hidden="true">
+    <div class="carrinho-header">
+      <h2>🛍️ Carrinho</h2>
+      <button id="fecharCarrinho" class="close-btn">✖</button>
+    </div>
+    <ul id="carrinhoItens" class="carrinho-itens"></ul>
+    <div class="carrinho-footer">
+      <p>Total: <strong id="total">R$ 0,00</strong></p>
+      <div class="cart-actions">
+        <button id="limparCarrinho" class="btn">Limpar</button>
+        <button id="finalizarCompra" class="btn primary">Finalizar</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Subsolo 13 • Dark Maximal</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
